@@ -3,61 +3,94 @@
 <head>
   <meta charset="utf-8" />
   <title>PetShop Amigo - Serviços</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Serviços — PetShop Amigo</h1>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="products.html">Produtos</a> |
-      <a href="services.html">Serviços</a> |
-      <a href="contact.html">Contato</a>
-    </nav>
-    <hr />
-  </header>
 
-  <main>
-    <h2>Serviços oferecidos</h2>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🐾 PetShop Amigo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="services.html">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-    <section aria-labelledby="banho-tosa">
-      <h3 id="banho-tosa">Banho e Tosa</h3>
-      <p>Serviço completo de banho e tosa realizados por profissionais qualificados. Inclui banho, secagem e tosa básica.</p>
-      <p><strong>Valor:</strong> a partir de R$ 79,90</p>
-      <p><strong>Tele-busca:</strong> Disponível mediante agendamento</p>
-    </section>
+  <main class="container my-5">
+    <h2 class="mb-4 text-center">Nossos Serviços</h2>
+    
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 border-primary">
+          <div class="card-header bg-primary text-white">Banho e Tosa</div>
+          <div class="card-body">
+            <h5 class="card-title">Cuidados completos</h5>
+            <p class="card-text">Serviço completo realizado por profissionais. Inclui banho, secagem, corte de unhas e limpeza de ouvidos.</p>
+            <p><strong>Valor:</strong> a partir de R$ 79,90</p>
+            <span class="badge bg-success">Tele-busca Disponível</span>
+          </div>
+        </div>
+      </div>
 
-    <section aria-labelledby="vacinacao">
-      <h3 id="vacinacao">Vacinação</h3>
-      <p>Aplicação de vacinas essenciais conforme calendário veterinário. Profissionais qualificados no local.</p>
-      <p><strong>Valor:</strong> variado conforme vacina (consulte)</p>
-      <p><strong>Tele-busca:</strong> Não disponível</p>
-    </section>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-header bg-secondary text-white">Vacinação</div>
+          <div class="card-body">
+            <h5 class="card-title">Saúde em dia</h5>
+            <p class="card-text">Aplicação de vacinas importadas conforme calendário veterinário.</p>
+            <p><strong>Valor:</strong> Sob consulta</p>
+            <span class="badge bg-warning text-dark">Apenas Presencial</span>
+          </div>
+        </div>
+      </div>
 
-    <section aria-labelledby="consulta">
-      <h3 id="consulta">Consulta Veterinária</h3>
-      <p>Consulta com médico-veterinário para avaliação clínica, orientações e prescrição de tratamentos.</p>
-      <p><strong>Valor:</strong> R$ 120,00</p>
-      <p><strong>Tele-busca:</strong> Não — agendamento presencial</p>
-    </section>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-header bg-secondary text-white">Consulta Veterinária</div>
+          <div class="card-body">
+            <h5 class="card-title">Avaliação Clínica</h5>
+            <p class="card-text">Consultas de rotina e emergências leves.</p>
+            <p><strong>Valor:</strong> R$ 120,00</p>
+            <span class="badge bg-warning text-dark">Apenas Presencial</span>
+          </div>
+        </div>
+      </div>
 
-    <section aria-labelledby="tosa-especial">
-      <h3 id="tosa-especial">Tosa Especial (Raças)</h3>
-      <p>Tosa especializada por raças, acabamento e higienização completa.</p>
-      <p><strong>Valor:</strong> a partir de R$ 120,00</p>
-      <p><strong>Tele-busca:</strong> Disponível mediante agendamento</p>
-    </section>
+      <div class="col-md-6 mb-4">
+        <div class="card h-100 border-primary">
+          <div class="card-header bg-primary text-white">Tosa Especial (Raças)</div>
+          <div class="card-body">
+            <h5 class="card-title">Estética Animal</h5>
+            <p class="card-text">Tosa da raça (tesoura) e acabamento específico.</p>
+            <p><strong>Valor:</strong> a partir de R$ 120,00</p>
+            <span class="badge bg-success">Tele-busca Disponível</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="contact.html" class="btn btn-lg btn-success">Agendar Agora</a>
+    </div>
   </main>
 
-  <footer>
-    <hr />
-    <p>© 2025 PetShop Amigo — Desenvolvido por [Seu Nome].</p>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="products.html">Produtos</a> |
-      <a href="services.html">Serviços</a> |
-      <a href="contact.html">Contato</a>
-    </nav>
+  <footer class="text-center">
+    <div class="container">
+      <p>© <span id="ano-atual">2025</span> PetShop Amigo.</p>
+    </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

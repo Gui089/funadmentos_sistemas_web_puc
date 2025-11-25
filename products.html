@@ -3,91 +3,102 @@
 <head>
   <meta charset="utf-8" />
   <title>PetShop Amigo - Produtos</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Produtos — PetShop Amigo</h1>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="products.html">Produtos</a> |
-      <a href="services.html">Serviços</a> |
-      <a href="contact.html">Contato</a>
-    </nav>
-    <hr />
-  </header>
 
-  <main>
-    <h2>Produtos</h2>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🐾 PetShop Amigo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-    <section id="categoria-racao" aria-labelledby="cat-racao">
-      <h3 id="cat-racao">Ração e Alimentação</h3>
+  <main class="container my-5">
+    <h2 class="mb-4 text-center">Nossos Produtos</h2>
 
-      <article>
-        <h4>Ração Premium Cão Adulto 15kg</h4>
-        <img src="https://via.placeholder.com/300x200?text=Racao+Adulto" alt="Ração Premium para Cães Adultos" />
-        <p>Ração completa para cães adultos, com vitaminas e minerais essenciais. Indicado para cães de porte médio e grande.</p>
-        <p><strong>Valor:</strong> R$ 199,90</p>
-      </article>
+    <section id="categoria-racao" class="mb-5">
+      <h3 class="border-bottom pb-2 mb-3">Ração e Alimentação</h3>
+      <div class="row g-4">
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://via.placeholder.com/300x200?text=Racao+Adulto" class="card-img-top" alt="Saco de ração premium para cães">
+            <div class="card-body">
+              <h5 class="card-title">Ração Premium Cão 15kg</h5>
+              <p class="card-text">Completa para cães adultos, rica em vitaminas.</p>
+              <p class="h5 text-primary">R$ 199,90</p>
+              <button class="btn btn-outline-primary btn-sm mt-2">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
 
-      <article>
-        <h4>Ração Super Gato Filhote 2kg</h4>
-        <img src="https://via.placeholder.com/300x200?text=Racao+Gato" alt="Ração para gatinhos" />
-        <p>Fórmula especial para filhotes com alto teor proteico e crescimento saudável.</p>
-        <p><strong>Valor:</strong> R$ 49,90</p>
-      </article>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://via.placeholder.com/300x200?text=Racao+Gato" class="card-img-top" alt="Saco de ração para gatos filhotes">
+            <div class="card-body">
+              <h5 class="card-title">Ração Super Gato Filhote 2kg</h5>
+              <p class="card-text">Fórmula especial para crescimento saudável.</p>
+              <p class="h5 text-primary">R$ 49,90</p>
+              <button class="btn btn-outline-primary btn-sm mt-2">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </section>
 
-    <hr />
+    <section id="categoria-acessorios" class="mb-5">
+      <h3 class="border-bottom pb-2 mb-3">Acessórios</h3>
+      <div class="row g-4">
+        
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://via.placeholder.com/300x200?text=Coleira" class="card-img-top" alt="Coleira ajustável para cães">
+            <div class="card-body">
+              <h5 class="card-title">Coleira Confort Plus</h5>
+              <p class="card-text">Coleira ajustável com almofada de neoprene.</p>
+              <p class="h5 text-primary">R$ 39,90</p>
+              <button class="btn btn-outline-primary btn-sm mt-2">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
 
-    <section id="categoria-acessorios" aria-labelledby="cat-acessorios">
-      <h3 id="cat-acessorios">Acessórios</h3>
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="https://via.placeholder.com/300x200?text=Cama+Pet" class="card-img-top" alt="Cama confortável para pets">
+            <div class="card-body">
+              <h5 class="card-title">Cama Aconchego G</h5>
+              <p class="card-text">Perfeita para descanso de cães e gatos.</p>
+              <p class="h5 text-primary">R$ 119,90</p>
+              <button class="btn btn-outline-primary btn-sm mt-2">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
 
-      <article>
-        <h4>Coleira Confort Plus</h4>
-        <img src="https://via.placeholder.com/300x200?text=Coleira" alt="Coleira para cães" />
-        <p>Coleira ajustável com almofada de neoprene, ideal para passeios diários.</p>
-        <p><strong>Valor:</strong> R$ 39,90</p>
-      </article>
-
-      <article>
-        <h4>Cama Aconchego G</h4>
-        <img src="https://via.placeholder.com/300x200?text=Cama+Pet" alt="Cama para pet" />
-        <p>Cama macia com enchimento, perfeita para descanso de cães e gatos.</p>
-        <p><strong>Valor:</strong> R$ 119,90</p>
-      </article>
-    </section>
-
-    <hr />
-
-    <section id="categoria-higiene" aria-labelledby="cat-higiene">
-      <h3 id="cat-higiene">Higiene e Saúde</h3>
-
-      <article>
-        <h4>Shampoo Antipulgas 500ml</h4>
-        <img src="https://via.placeholder.com/300x200?text=Shampoo" alt="Shampoo antipulgas" />
-        <p>Shampoo com ação antipulgas e propriedades hidratantes para pele sensível.</p>
-        <p><strong>Valor:</strong> R$ 29,90</p>
-      </article>
-
-      <article>
-        <h4>Escova Dental Pet</h4>
-        <img src="https://via.placeholder.com/300x200?text=Escova+Dental" alt="Escova dental para pet" />
-        <p>Kit escova dental com aplicador de pasta específico para higiene bucal animal.</p>
-        <p><strong>Valor:</strong> R$ 24,90</p>
-      </article>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <hr />
-    <p>© 2025 PetShop Amigo — Desenvolvido por [Seu Nome].</p>
-    <nav>
-      <a href="index.html">Início</a> |
-      <a href="products.html">Produtos</a> |
-      <a href="services.html">Serviços</a> |
-      <a href="contact.html">Contato</a>
-    </nav>
+  <footer class="text-center">
+    <div class="container">
+      <p>© <span id="ano-atual">2025</span> PetShop Amigo.</p>
+    </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
